@@ -12,7 +12,7 @@
       "id": "caa00000-0000-4000-8000-000000000001",
       "label": "Agua",
       "category": "Necesidades",
-      "imagePath": "/pictograms/water.png",
+      "imagePath": "assets/water.png",
       "arasaacId": 2248,
       "sourceUrl": "https://api.arasaac.org/v1/pictograms/2248",
       "pageUrl": "https://arasaac.org/pictograms/es/2248",
@@ -28,7 +28,7 @@
       "id": "caa00000-0000-4000-8000-000000000004",
       "label": "Ayuda",
       "category": "Necesidades",
-      "imagePath": "/pictograms/help.png",
+      "imagePath": "assets/help.png",
       "arasaacId": 12252,
       "sourceUrl": "https://api.arasaac.org/v1/pictograms/12252",
       "pageUrl": "https://arasaac.org/pictograms/es/12252",
@@ -47,7 +47,7 @@
       "id": "caa00000-0000-4000-8000-000000000009",
       "label": "Jugar",
       "category": "Acciones",
-      "imagePath": "/pictograms/play.png",
+      "imagePath": "assets/play.png",
       "arasaacId": 2439,
       "sourceUrl": "https://api.arasaac.org/v1/pictograms/2439",
       "pageUrl": "https://arasaac.org/pictograms/es/2439",
@@ -58,6 +58,23 @@
       "imageSha256": "6dca965470e4a5dc29f5fcdf375b047f58b3f5c7fbc2db88fde3d0449657ac43",
       "defaultMessage": "Quiero jugar",
       "position": 9
+    },
+    {
+      "id": "caa00000-0000-4000-8000-000000000073",
+      "label": "Descansar",
+      "category": "Acciones",
+      "imagePath": "assets/pause.png",
+      "arasaacId": 3299,
+      "sourceUrl": "https://api.arasaac.org/v1/pictograms/3299",
+      "pageUrl": "https://arasaac.org/pictograms/es/3299",
+      "keywords": [
+        "descansar",
+        "reposar"
+      ],
+      "sourceSha256": "0a76c67d068f06b700dbdf08bab853b948f4a0d06bce63d10e08b7d2439f0697",
+      "imageSha256": "a09d2318d07eb4b96a191784fcf77ccf036cfc146bfa70c7fa2579e0294e73c0",
+      "defaultMessage": "Quiero descansar un rato",
+      "position": 73
     }
   ],
   "excluded": [
