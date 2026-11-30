@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "reviewedOn": "2026-11-21",
+  "author": "Sergio Palao",
+  "owner": "Gobierno de Aragón",
+  "source": "ARASAAC",
+  "terms": "https://arasaac.org/terms-of-use",
+  "license": "CC BY-NC-SA",
+  "adaptation": "Escalado proporcional a 90 × 90 dentro de un PNG blanco de 96 × 96, sin recorte.",
+  "items": [
+    {
+      "id": "caa00000-0000-4000-8000-000000000001",
+      "label": "Agua",
+      "category": "Necesidades",
+      "imagePath": "/pictograms/water.png",
+      "arasaacId": 2248,
+      "sourceUrl": "https://api.arasaac.org/v1/pictograms/2248",
+      "pageUrl": "https://arasaac.org/pictograms/es/2248",
+      "keywords": [
+        "agua"
+      ],
+      "sourceSha256": "88df8a0a982fe481b80fd97dd3ad2e1f6c70ce1df19bf401d0327daac9731d81",
+      "imageSha256": "066de2deacd694e29e8e7ca57d37d4988c306730895af75980a638ac62db7c94",
+      "defaultMessage": "Quiero agua",
+      "position": 1
+    },
+    {
+      "id": "caa00000-0000-4000-8000-000000000004",
+      "label": "Ayuda",
+      "category": "Necesidades",
+      "imagePath": "/pictograms/help.png",
+      "arasaacId": 12252,
+      "sourceUrl": "https://api.arasaac.org/v1/pictograms/12252",
+      "pageUrl": "https://arasaac.org/pictograms/es/12252",
+      "keywords": [
+        "apoyo",
+        "ayuda",
+        "colaboración",
+        "cooperación"
+      ],
+      "sourceSha256": "b8dfc597be49bf0486e82209b2f2e564ac89afdf848aa8d68d435a65f71b3fa6",
+      "imageSha256": "2b9758f006b1fa17347c3f8780bf027b3dd5225692113ce271ae0c88bcdf33e0",
+      "defaultMessage": "Necesito ayuda",
+      "position": 4
+    },
+    {
+      "id": "caa00000-0000-4000-8000-000000000009",
+      "label": "Jugar",
+      "category": "Acciones",
+      "imagePath": "/pictograms/play.png",
+      "arasaacId": 2439,
+      "sourceUrl": "https://api.arasaac.org/v1/pictograms/2439",
+      "pageUrl": "https://arasaac.org/pictograms/es/2439",
+      "keywords": [
+        "jugar"
+      ],
+      "sourceSha256": "acefd7dcbf042ed270ffaf5f31f55f051f49dd872f30d77b99802dfef26da3b8",
+      "imageSha256": "6dca965470e4a5dc29f5fcdf375b047f58b3f5c7fbc2db88fde3d0449657ac43",
+      "defaultMessage": "Quiero jugar",
+      "position": 9
+    }
+  ],
+  "excluded": [
+    {
+      "id": "caa00000-0000-4000-8000-000000000049",
+      "label": "Inseguridad",
+      "imagePath": "/pictograms/extra-49.png",
+      "legacySha256": "05df069fcc5916159f6792a560ad49712e318992c04304bfa001b03e4b1caf61",
+      "reason": "Fuera del catálogo inicial hasta revisión profesional; archivo conservado para registros anteriores."
+    },
+    {
+      "id": "caa00000-0000-4000-8000-000000000050",
+      "label": "Frustración",
+      "imagePath": "/pictograms/extra-50.png",
+      "legacySha256": "706773d65c10025e073e987c10ad9a636990ee4a7a49c6bfbecd4bd9844e5d1a",
+      "reason": "Fuera del catálogo inicial hasta revisión profesional; archivo conservado para registros anteriores."
+    },
+    {
+      "id": "caa00000-0000-4000-8000-000000000051",
+      "label": "Entusiasmo",
+      "imagePath": "/pictograms/extra-51.png",
+      "legacySha256": "02110cc9108127a5178a75ecb3f18ff703c6ad5aeb6c1cd9d1c270335960d552",
+      "reason": "Fuera del catálogo inicial hasta revisión profesional; archivo conservado para registros anteriores."
+    }
+  ]
+}
